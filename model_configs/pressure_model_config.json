@@ -1,0 +1,111 @@
+{
+    "model_name": "Seasonal_Ridge_HGB_Residual",
+    "target": "pressure",
+    "input_features": [
+        "sol",
+        "local_solar_seconds",
+        "time_sin",
+        "time_cos",
+        "solar_longitude",
+        "season_sin",
+        "season_cos"
+    ],
+    "engineered_features": [
+        "daily_sin_1",
+        "daily_cos_1",
+        "daily_sin_2",
+        "daily_cos_2",
+        "daily_sin_3",
+        "daily_cos_3",
+        "daily_sin_4",
+        "daily_cos_4",
+        "season_sin_1",
+        "season_cos_1",
+        "season_sin_2",
+        "season_cos_2",
+        "season_sin_3",
+        "season_cos_3",
+        "season_sin_4",
+        "season_cos_4",
+        "interaction_d1_s1_ss",
+        "interaction_d1_s1_sc",
+        "interaction_d1_s1_cs",
+        "interaction_d1_s1_cc",
+        "interaction_d1_s2_ss",
+        "interaction_d1_s2_sc",
+        "interaction_d1_s2_cs",
+        "interaction_d1_s2_cc",
+        "interaction_d2_s1_ss",
+        "interaction_d2_s1_sc",
+        "interaction_d2_s1_cs",
+        "interaction_d2_s1_cc",
+        "interaction_d2_s2_ss",
+        "interaction_d2_s2_sc",
+        "interaction_d2_s2_cs",
+        "interaction_d2_s2_cc"
+    ],
+    "raw_sol_feature_used": false,
+    "mars_sol_seconds": 88775.244,
+    "training_sol_range": [
+        3903,
+        4384
+    ],
+    "validation_sol_range": [
+        4285,
+        4384
+    ],
+    "test_sol_range": [
+        4385,
+        4584
+    ],
+    "training_records": 252943,
+    "validation_records": 52004,
+    "test_records": 106157,
+    "validation_comparison": [
+        {
+            "Model": "Seasonal_Ridge_HGB_Residual",
+            "MAE": 22.724296743236845,
+            "RMSE": 27.869488537524145,
+            "R2": -0.18519354038136515,
+            "Bias": -21.832621604936445,
+            "Actual_Mean": 795.4021159689013,
+            "Predicted_Mean": 773.5694943639648
+        },
+        {
+            "Model": "Seasonal_Ridge",
+            "MAE": 24.61252785866913,
+            "RMSE": 29.18834956939557,
+            "R2": -0.30002096579948656,
+            "Bias": -23.428550027008534,
+            "Actual_Mean": 795.4021159689013,
+            "Predicted_Mean": 771.9735659418927
+        },
+        {
+            "Model": "HistGB_Large",
+            "MAE": 47.68990434450993,
+            "RMSE": 58.461707156947924,
+            "R2": -4.215239590919367,
+            "Bias": -41.681677758247915,
+            "Actual_Mean": 795.4021159689013,
+            "Predicted_Mean": 753.7204382106532
+        },
+        {
+            "Model": "HistGB_Small",
+            "MAE": 50.74452618155003,
+            "RMSE": 61.123863772785455,
+            "R2": -4.70102409980698,
+            "Bias": -47.37414553020936,
+            "Actual_Mean": 795.4021159689013,
+            "Predicted_Mean": 748.0279704386919
+        }
+    ],
+    "test_metrics": {
+        "MAE": 8.690344048655048,
+        "RMSE": 10.24171688811298,
+        "R2": 0.8797039519903601,
+        "Bias": 8.256156555316068,
+        "Actual_Mean": 821.1199068059433,
+        "Predicted_Mean": 829.3760633612594
+    },
+    "old_model_test_metrics": null
+}

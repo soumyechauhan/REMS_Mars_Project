@@ -1,0 +1,30 @@
+{
+    "model_type": "Humidity Model C",
+    "selected_model": "HistGradientBoosting",
+    "features": [
+        "sol",
+        "local_solar_seconds",
+        "time_sin",
+        "time_cos",
+        "solar_longitude",
+        "season_sin",
+        "season_cos",
+        "ambient_temperature",
+        "pressure",
+        "humidity_sensor_temperature",
+        "boom1_air_temperature",
+        "boom2_air_temperature"
+    ],
+    "target": "relative_humidity",
+    "training_sol_range": [
+        3903,
+        4384
+    ],
+    "testing_sol_range": [
+        4385,
+        4584
+    ],
+    "test_mae": 2.401954957248752,
+    "test_rmse": 5.672532119345338,
+    "test_r2": 0.5262299349839267
+}

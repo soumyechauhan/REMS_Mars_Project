@@ -19,3 +19,16 @@ __pycache__/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Large local datasets
+data/
+converted_csv/
+
+# Pretrained models distributed through GitHub Releases
+models/
+
+# Local prediction outputs
+results/
+
+# Python-generated files
+*.pyc

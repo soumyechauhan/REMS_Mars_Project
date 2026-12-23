@@ -1,0 +1,29 @@
+{
+    "features": [
+        "sol",
+        "local_solar_seconds",
+        "time_sin",
+        "time_cos",
+        "solar_longitude",
+        "season_sin",
+        "season_cos"
+    ],
+    "targets": {
+        "temperature": "ambient_temperature",
+        "pressure": "pressure",
+        "humidity": "relative_humidity"
+    },
+    "selected_models": {
+        "temperature": "RandomForest",
+        "pressure": "HistGradientBoosting",
+        "humidity": "HistGradientBoosting"
+    },
+    "training_sol_range": [
+        3903,
+        4384
+    ],
+    "testing_sol_range": [
+        4385,
+        4584
+    ]
+}
